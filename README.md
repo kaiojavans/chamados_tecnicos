@@ -38,8 +38,8 @@ Sistema para controlar chamados de suporte técnico: alguém descreve um problem
 ### 1. Baixar o projeto
 
 ```bash
-git clone <LINK-DO-REPOSITORIO>
-cd <PASTA-DO-REPOSITORIO>
+git clone https://github.com/kaiojavans/chamados_tecnicos.git
+cd chamados_tecnicos
 ```
 
 ### 2. Instalar as dependências
